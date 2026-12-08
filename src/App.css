@@ -1,0 +1,343 @@
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  display: block;
+  margin: 0;
+  min-width: 320px;
+  background: #f5f7f5;
+  color: #142e2a;
+  font-family: Arial, sans-serif;
+}
+
+#root {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: 0;
+  text-align: left;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.atcs-site {
+  width: 100%;
+  overflow: hidden;
+}
+
+.atcs-header {
+  max-width: 1180px;
+  min-height: 80px;
+  margin: auto;
+  padding: 0 28px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.atcs-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 21px;
+  font-weight: 800;
+}
+
+.atcs-brand-mark {
+  width: 36px;
+  height: 36px;
+  display: grid;
+  place-items: center;
+  border-radius: 10px;
+  background: #b9f36b;
+}
+
+.atcs-nav {
+  display: flex;
+  gap: 28px;
+  color: #536762;
+  font-size: 14px;
+}
+
+.atcs-header-cta,
+.atcs-button-primary {
+  padding: 13px 18px;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  border-radius: 30px;
+  background: #b9f36b;
+  color: #17332e;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.atcs-hero {
+  max-width: 1180px;
+  min-height: 540px;
+  margin: 16px auto 0;
+  padding: 60px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 44px;
+  border-radius: 26px;
+  background: #102f2d;
+  color: white;
+}
+
+.atcs-eyebrow {
+  color: #3d8d76;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.atcs-hero .atcs-eyebrow {
+  color: #b9f36b;
+}
+
+.atcs-hero h1 {
+  margin: 18px 0;
+  font-size: clamp(42px, 5vw, 66px);
+  line-height: 1.05;
+  letter-spacing: -2px;
+}
+
+.atcs-hero h1 span {
+  color: #b9f36b;
+}
+
+.atcs-hero-description,
+.atcs-intro > p:last-child {
+  color: #aebfba;
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+.atcs-hero-actions {
+  margin-top: 28px;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 22px;
+}
+
+.atcs-button-text {
+  color: white;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.atcs-hero-note {
+  margin-top: 24px;
+  color: #aebfba;
+  font-size: 12px;
+}
+
+.atcs-hero-visual {
+  position: relative;
+  overflow: hidden;
+  border-radius: 20px;
+  background: #e8efea;
+}
+
+.atcs-hero-visual img {
+  width: 100%;
+  min-height: 320px;
+  display: block;
+  object-fit: cover;
+}
+
+.atcs-visual-caption {
+  position: absolute;
+  right: 16px;
+  bottom: 16px;
+  padding: 12px 16px;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  border-radius: 24px;
+  background: white;
+  color: #17332e;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.atcs-live-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: #58bd71;
+}
+
+.atcs-intro {
+  max-width: 760px;
+  margin: 90px auto 64px;
+  padding: 0 24px;
+  text-align: center;
+}
+
+.atcs-intro h2,
+.atcs-placeholder h2 {
+  margin: 14px 0;
+  font-size: clamp(30px, 4vw, 44px);
+  letter-spacing: -1px;
+}
+
+.atcs-intro > p:last-child {
+  color: #657570;
+}
+
+.atcs-placeholder {
+  max-width: 1124px;
+  margin: 20px auto;
+  padding: 42px;
+  border: 1px solid #e1e8e3;
+  border-radius: 20px;
+  background: white;
+}
+
+.atcs-placeholder p {
+  color: #657570;
+  line-height: 1.6;
+}
+
+@media (max-width: 800px) {
+  .atcs-nav {
+    gap: 14px;
+  }
+
+  .atcs-hero {
+    margin: 12px 16px 0;
+    padding: 38px;
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 560px) {
+  .atcs-header {
+    min-height: 68px;
+    padding: 0 16px;
+  }
+
+  .atcs-nav {
+    display: none;
+  }
+
+  .atcs-header-cta {
+    padding: 11px 13px;
+    font-size: 12px;
+  }
+
+  .atcs-hero {
+    margin: 8px 10px 0;
+    padding: 30px 22px;
+    gap: 28px;
+  }
+
+  .atcs-hero h1 {
+    font-size: 43px;
+  }
+
+  .atcs-hero-visual img {
+    min-height: 220px;
+  }
+
+  .atcs-placeholder {
+    margin: 14px 10px;
+    padding: 28px 22px;
+  }
+}
+
+.atcs-how {
+  max-width: 1180px;
+  margin: 0 auto 80px;
+  padding: 0 28px;
+}
+
+.atcs-section-heading {
+  max-width: 680px;
+  margin: 0 auto 34px;
+  text-align: center;
+}
+
+.atcs-section-heading h2 {
+  margin: 12px 0;
+  color: #142f2c;
+  font-size: clamp(30px, 4vw, 44px);
+  letter-spacing: -1px;
+}
+
+.atcs-section-heading > p:last-child {
+  color: #657570;
+  line-height: 1.7;
+}
+
+.atcs-steps {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.atcs-step-card {
+  min-height: 230px;
+  padding: 24px 20px;
+  border: 1px solid #e1e8e3;
+  border-radius: 18px;
+  background: #fff;
+}
+
+.atcs-step-number {
+  width: 40px;
+  height: 40px;
+  display: grid;
+  place-items: center;
+  border-radius: 12px;
+  background: #eaf6df;
+  color: #285b45;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.atcs-step-card h3 {
+  margin: 22px 0 10px;
+  color: #17332e;
+  font-size: 17px;
+}
+
+.atcs-step-card p {
+  margin: 0;
+  color: #657570;
+  font-size: 13px;
+  line-height: 1.65;
+}
+
+@media (max-width: 900px) {
+  .atcs-steps {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 560px) {
+  .atcs-how {
+    padding: 0 12px;
+  }
+
+  .atcs-steps {
+    grid-template-columns: 1fr;
+  }
+
+  .atcs-step-card {
+    min-height: 0;
+  }
+}
